@@ -6,9 +6,9 @@
 
 ## 6.Tag - 27.11.2026
 ### Meine Ziele
-- [ ]
-- [ ]
-- [ ]
+- [ ] Die Vorführung fürs Backup-Skript üben und erklären, wie das ZIP geprüft wird.
+- [ ] Den nächsten Auftrag in Python Essentials 2 lösen und den Code mit zwei Beispielen testen.
+- [ ] Die GitHub-CLI (gh) ausprobieren. Ein Test-Repo erstellen, es klonen und einen Pull Request öffnen. Danach ausprobieren, wie ich meine Obsidian-Notizen über GitHub synchronisieren kann.
 
 ## 5.Tag - 20.11.2026
 ### Meine Ziele
