@@ -4,12 +4,17 @@
 - [x] Omarchy Linux als Main OS verwenden können.
 - [ ] Ideen für ein Cyberdeck sammeln. 
 
+## 6.Tag - 27.11.2026
+### Meine Ziele
+- [ ]
+- [ ]
+- [ ]
+
 ## 5.Tag - 20.11.2026
 ### Meine Ziele
 - [x] Omarchy OS custom einrichten
-- [ ] Mich mit der Anwendung von Python auseinandersetzen
+- [x] Mich mit der Anwendung von Python auseinandersetzen
 - [x] Mein Projekt (Backup Systems) fertig machen.
-
 
 ## 4.Tag - 13.11.2026
 ### Meine Ziele
