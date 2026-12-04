@@ -6,9 +6,9 @@
 
 ## 7. Tag - 04.12.2026
 ### Meine Ziele
-- [ ] In Python Essentials 1 das nächste Kapitel bzw. die nächsten zwei Aufgaben abschliessen, den Code mit eigenen Testfällen prüfen und die wichtigsten Konzepte kurz zusammenfassen.
+- [x] In Python Essentials 1 das nächste Kapitel bzw. die nächsten zwei Aufgaben abschliessen, den Code mit eigenen Testfällen prüfen und die wichtigsten Konzepte kurz zusammenfassen.
 - [x] Mindestens drei verschiedene Cyberdeck-Projekte recherchieren und in einer strukturierten Obsidian-Notiz konkrete Ideen zu Einsatzzweck, Formfaktor/Design, möglicher Hardware (z. B. Raspberry Pi/Mini-PC, Display, Tastatur, Gehäuse) und Software/OS sammeln.
-- [ ] Die Synchronisation meiner Obsidian-Notizen über GitHub fertig einrichten (inkl. sauberer `.gitignore`), einen vollständigen Änderungs-Durchlauf (`commit`, `push`, `pull`) testen und den Ablauf kurz dokumentieren.
+- [x] Die Synchronisation meiner Obsidian-Notizen über GitHub fertig einrichten (inkl. sauberer `.gitignore`), einen vollständigen Änderungs-Durchlauf (`commit`, `push`, `pull`) testen und den Ablauf kurz dokumentieren.
 
 ## 6.Tag - 27.11.2026
 ### Meine Ziele
