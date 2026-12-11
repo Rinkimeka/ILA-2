@@ -6,9 +6,9 @@
 
 ## 8. Tag - 11.12.2026
 ### Meine Ziele
--[x] Ich möchte KDE Connect zwischen meinem iPhone und meinem Linux-Laptop (Omarchy / Hyprland) vollständig einrichten und das Remote-Input-Problem unter Wayland mittels `xdg-desktop-portal` (`RemoteDesktop`-Bridge) lösen.
--[x] Ich möchte eigene Shell-Befehle für das **Run Command**-Plugin von KDE Connect erstellen, sinnvoll strukturieren und testen (z. B. Bildschirm sperren/entsperren, Lautstärke, Mediensteuerung, Helligkeit und Energieoptionen).
--[x] Ich möchte eine sichere Lösung für das Entsperren per Fernbefehl umsetzen (mit GNOME Keyring / `secret-tool` statt Klartext-Passwort) sowie das gesamte Setup und meine Erkenntnisse in einem privaten GitHub-Repository dokumentieren.
+- [x] Ich möchte KDE Connect zwischen meinem iPhone und meinem Linux-Laptop (Omarchy / Hyprland) vollständig einrichten und das Remote-Input-Problem unter Wayland mittels `xdg-desktop-portal` (`RemoteDesktop`-Bridge) lösen.
+- [x] Ich möchte eigene Shell-Befehle für das **Run Command**-Plugin von KDE Connect erstellen, sinnvoll strukturieren und testen (z. B. Bildschirm sperren/entsperren, Lautstärke, Mediensteuerung, Helligkeit und Energieoptionen).
+- [x] Ich möchte eine sichere Lösung für das Entsperren per Fernbefehl umsetzen (mit GNOME Keyring / `secret-tool` statt Klartext-Passwort) sowie das gesamte Setup und meine Erkenntnisse in einem privaten GitHub-Repository dokumentieren.
 
 ## 7. Tag - 04.12.2026
 ### Meine Ziele
